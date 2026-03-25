@@ -1,0 +1,43 @@
+name: Feature Request
+description: Suggest a new feature for the Cash App Clone
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a feature! Please fill out the form below.
+        **Note:** Issues that are not related to this project (Cash App Clone) will be closed as spam.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Feature Description
+      description: A clear and concise description of the feature you'd like.
+      placeholder: Describe the feature...
+    validations:
+      required: true
+
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Motivation
+      description: Why would this feature be useful? What problem does it solve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Have you considered any alternative solutions or workarounds?
+    validations:
+      required: false
+
+  - type: input
+    id: device
+    attributes:
+      label: Device Model
+      description: Which iPhone model(s) should this feature target?
+      placeholder: e.g., iPhone 11, iPhone 13, All
+    validations:
+      required: false
